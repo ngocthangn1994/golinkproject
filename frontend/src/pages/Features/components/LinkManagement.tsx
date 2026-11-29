@@ -10,12 +10,12 @@ const LinkManagement = () => {
   ];
   return (
     <>
-      <div className="flex justify-center justify-between items-center gap-50 border-b border-slate-200 py-5">
+      <div className="md:flex justify-center justify-between items-center gap-50 border-b border-slate-200 py-5">
         <div className="space-y-1">
           <Badge size="sm" style="primary">
             LINK MANAGEMENT
           </Badge>
-          <div className="mt-3 w-md">
+          <div className="mt-3 md:w-md">
             <p className={sizes.md}>Keep your saved links easy to find.</p>
             <p>
               See your shortcuts and their destination URLs togetherin Recent

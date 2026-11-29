@@ -9,7 +9,7 @@ const CreateShortCut = () => {
           3
         </p>
 
-        <Card optional="grid grid-cols-[0.4fr_0.6fr] p-10 shadow-sm hover:shadow-lg">
+        <Card optional="grid md:grid-cols-[0.4fr_0.6fr] p-10 shadow-sm hover:shadow-lg">
           <div className="space-y-3">
             <Badge size="sm" style="primary">
               STEP 03
@@ -17,7 +17,7 @@ const CreateShortCut = () => {
             <p className="text-3xl font-bold mt-5">
               Create your first shortcut
             </p>
-            <p className="w-xs">
+            <p className="md:w-xs">
               Choose a keyword, paste the destination URL, then select Create
               Link
             </p>
@@ -25,7 +25,10 @@ const CreateShortCut = () => {
               <span>amazon - https://www.amazon.com/</span>
             </Badge>
           </div>
-          <img className="w-120 object-cover h-auto" src={createShortCut} />
+          <img
+            className="w-60 md:w-120 object-cover h-auto"
+            src={createShortCut}
+          />
         </Card>
       </div>
     </>

@@ -3,7 +3,7 @@ import { FcGoogle } from "react-icons/fc";
 function BrowserFaster() {
   return (
     <>
-      <div className="border border-slate-200 bg-sky-50 grid grid-cols-2 p-10 text-center items-center text-slate-600">
+      <div className="border border-slate-200 bg-sky-50 grid md:grid-cols-2 p-10 text-center items-center text-slate-600">
         <div>
           <p className="text-2xl font-bold">Ready to browse faster?</p>
           <p>Join thousands of users who save time with Golink</p>

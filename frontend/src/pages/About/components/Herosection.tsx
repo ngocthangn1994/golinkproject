@@ -43,12 +43,12 @@ function HeroSection() {
   return (
     <>
       <div>
-        <div className="grid grid-cols-[1.3fr_0.9fr] px-10 text-slate-600 items-center">
+        <div className="md:grid grid-cols-[1.3fr_0.9fr] px-5 md:px-10 text-slate-600 items-center">
           <div className="space-y-5">
-            <p className="flex items-center  gap-3 text-blue-600 bg-sky-50 w-sm text-center font-bold p-2 rounded-xl">
+            <p className="flex items-center gap-3 text-blue-600 bg-sky-50 md:w-sm text-center font-bold p-2 rounded-xl">
               <MdAutoAwesome /> About GoLink
             </p>
-            <div className="text-7xl font-bold">
+            <div className="text-6xl md:text-7xl font-bold">
               <p>
                 Making links <p className="text-blue-600">smarter</p> and
                 simpler.
@@ -67,11 +67,11 @@ function HeroSection() {
               </p>
             </div>
           </div>
-          <div className="w-150 h-150">
+          <div className="md:w-150 md:h-150">
             <img className="w-full h-full object-contain" src={golinkAbout} />
           </div>
         </div>
-        <div className="grid grid-cols-4 gap-5 p-5 text-slate-600">
+        <div className="grid md:grid-cols-4 gap-5 p-5 text-slate-600">
           {list.map((item) => (
             <div className="grid grid-cols-2 items-center border border-slate-200 p-5 rounded-xl">
               <span>{item.icon}</span>

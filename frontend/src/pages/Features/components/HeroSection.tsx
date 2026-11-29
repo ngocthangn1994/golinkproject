@@ -13,7 +13,7 @@ const items = [
   },
   {
     icon: <GoBrowser />,
-    name: "Keyword navigation",
+    name: "Your Keyword",
   },
   {
     icon: <RiStackLine />,
@@ -47,14 +47,14 @@ function HeroSection() {
           shortcuts.
         </p>
       </div>
-      <div className="grid grid-cols-2 md:grid-cols-4 gap-3 items-center py-5 px-20">
+      <div className="grid grid-cols-2 md:grid-cols-4 gap-3 items-center md:py-5 md:px-20">
         {items.map((item) => (
           <Badge
             size="sm"
             style="secondary"
-            optional="flex items-center gap-3 flex justify-center shadow-sm"
+            optional="flex items-center gap-3 flex justify-center shadow-sm text-sm md:text-xl"
           >
-            <span className="text-xl">{item.icon}</span>
+            <span>{item.icon}</span>
             <p className="font-semibold">{item.name}</p>
           </Badge>
         ))}

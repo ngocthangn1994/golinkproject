@@ -17,12 +17,15 @@ function Footer() {
       <div className="px-10 text-slate-600 grid grid-cols-3 items-center border-t border-slate-200">
         <div>
           <Logo />
-          <p className="w-xs">
-            The browser extension that lets you go anywhere with one word.
-          </p>
-          <p>Type less. Browse faster</p>
+
+          <div className="hidden md:block w-xs">
+            <p>
+              The browser extension that lets you go anywhere with one word.
+            </p>
+            <p>Type less. Browse faster</p>
+          </div>
         </div>
-        <div className="flex flex-col">
+        <div className="md:flex flex-col">
           <p className="font-bold">Product</p>
           {productMenu.map((item) => (
             <NavLink
@@ -35,7 +38,7 @@ function Footer() {
             </NavLink>
           ))}
         </div>
-        <div className="flex flex-col">
+        <div className="md:flex flex-col">
           <p className="font-bold">Company</p>
           {companyMenu.map((item) => (
             <NavLink

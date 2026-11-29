@@ -11,13 +11,13 @@ const AddGolynk = () => {
           1
         </p>
 
-        <Card optional="grid grid-cols-[0.4fr_0.6fr] p-10 shadow-sm hover:shadow-lg">
+        <Card optional="md:grid grid-cols-[0.4fr_0.6fr] p-10 shadow-sm hover:shadow-lg">
           <div className="space-y-3">
             <Badge size="sm" style="primary">
               STEP 01
             </Badge>
             <p className="text-3xl font-bold mt-5">Add Golynk to Chrome</p>
-            <p className="w-xs">
+            <p className="md:w-xs">
               Select Add to Chrome and complete the installation in Chrome.
             </p>
             <Button
@@ -29,7 +29,7 @@ const AddGolynk = () => {
               <span className="text-white">Add to Chrome</span>
             </Button>
           </div>
-          <img className="w-120 object-cover h-auto" src={addGolynk} />
+          <img className="w-60 md:w-120 object-cover h-auto" src={addGolynk} />
         </Card>
       </div>
     </>

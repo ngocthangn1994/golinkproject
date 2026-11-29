@@ -46,7 +46,7 @@ function WhyPeopleLoveGolink() {
     <>
       <div className="text-center px-5 text-slate-600">
         <p className="text-3xl font-bold mb-5">Why people love GoLink</p>
-        <div className="grid grid-cols-5 gap-5">
+        <div className="grid md:grid-cols-5 gap-5 px-5">
           {list.map((item) => (
             <div className="flex border border-slate-200 p-5 rounded-xl shadow-sm hover:shadow-lg">
               <span>{item.icon}</span>

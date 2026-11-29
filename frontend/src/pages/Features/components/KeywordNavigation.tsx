@@ -10,14 +10,14 @@ const CustomKeyword = () => {
   ];
   return (
     <>
-      <div className="flex justify-center gap-50 items-center border-b border-slate-200 py-5">
+      <div className="md:flex justify-center gap-50 items-center border-b border-slate-200 py-5">
         <img className="w-120 h-auto object-cover" src={keywordNavigation} />
 
         <div className="space-y-1">
           <Badge size="sm" style="primary">
             KEYWORD NAVIGATION
           </Badge>
-          <div className="mt-3 w-md">
+          <div className="mt-3 md:w-md">
             <p className={sizes.md}>Open your saved destination directly.</p>
             <p>
               Use a saved keyword in Chrome's address bar to reach the website

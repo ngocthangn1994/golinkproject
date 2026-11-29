@@ -16,8 +16,8 @@ function Features() {
           <KeywordNavigation />
           <LinkManagement />
           <ClickCount />
-          <Footer />
         </div>
+        <Footer />
       </div>
     </>
   );

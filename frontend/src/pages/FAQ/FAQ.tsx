@@ -9,7 +9,7 @@ function FAQ() {
       <div className="space-y-5 text-slate-600">
         <Header />
         <HeroSection />
-        <div className="grid grid-cols-[0.2fr_0.8fr] p-5">
+        <div className="grid md:grid-cols-[0.2fr_0.8fr] p-5">
           <QuickQuestion />
           <Questions />
         </div>

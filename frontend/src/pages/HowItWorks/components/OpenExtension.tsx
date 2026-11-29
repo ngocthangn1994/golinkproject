@@ -10,13 +10,13 @@ const OpenExtension = () => {
           2
         </p>
 
-        <Card optional="grid grid-cols-[0.4fr_0.6fr] p-10 shadow-sm hover:shadow-lg">
+        <Card optional="grid md:grid-cols-[0.4fr_0.6fr] p-10 shadow-sm hover:shadow-lg">
           <div className="space-y-3">
             <Badge size="sm" style="primary">
               STEP 02
             </Badge>
             <p className="text-3xl font-bold mt-5">Open the extension</p>
-            <p className="w-xs">
+            <p className="md:w-xs">
               Open Chrome's extensions menu and select Golynk.
             </p>
             <Badge size="sm" style="primary" optional="flex items-center gap-1">
@@ -24,7 +24,10 @@ const OpenExtension = () => {
               <span>Pink Golynk to keep it within easy reach</span>
             </Badge>
           </div>
-          <img className="w-120 object-cover h-auto" src={openExtension} />
+          <img
+            className="w-60 md:w-120 object-cover h-auto"
+            src={openExtension}
+          />
         </Card>
       </div>
     </>

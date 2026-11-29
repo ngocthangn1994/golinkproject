@@ -9,7 +9,7 @@ const GoKeyWord = () => {
           4
         </p>
 
-        <Card optional="grid grid-cols-[0.4fr_0.6fr] p-10 shadow-sm hover:shadow-lg">
+        <Card optional="grid md:grid-cols-[0.4fr_0.6fr] p-10 shadow-sm hover:shadow-lg">
           <div className="space-y-3">
             <Badge size="sm" style="primary">
               STEP 04
@@ -17,13 +17,13 @@ const GoKeyWord = () => {
             <p className="text-3xl font-bold mt-5">
               Type your keyword and press Enter
             </p>
-            <p className="w-xs">
+            <p className="md:w-xs">
               Enter your saved keyword in Chrome's address bar to open its
               destination.
             </p>
             <p>Your saved keyword takes you straight to its website.</p>
           </div>
-          <img className="w-120 object-cover h-auto" src={goKeyword} />
+          <img className="w-60 md:w-120 object-cover h-auto" src={goKeyword} />
         </Card>
       </div>
     </>

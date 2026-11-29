@@ -3,6 +3,8 @@ import { SiSamsclub } from "react-icons/si";
 import { FaGithub } from "react-icons/fa";
 import { SiGmail } from "react-icons/si";
 import { FaYoutube } from "react-icons/fa";
+import { RiNetflixFill } from "react-icons/ri";
+
 import Card from "../../../components/ui/Card";
 function PopularShortCut() {
   const menu = [
@@ -36,6 +38,12 @@ function PopularShortCut() {
       url: "youtube.com",
       detail: "Type yt -> Open Youtube",
     },
+    {
+      icon: <RiNetflixFill className="text-5xl text-red-600" />,
+      keyword: "nl",
+      url: "netflix.com",
+      detail: "Type nl -> Open Netflix",
+    },
   ];
   return (
     <>
@@ -44,9 +52,9 @@ function PopularShortCut() {
           Your favorite sites. Your own shortcuts.
         </p>
         <p className="mb-10 text-2xl">Chose words that make sense to you.</p>
-        <div className="md:grid grid-cols-5 gap-5 items-center">
+        <div className="grid grid-cols-2 md:grid-cols-3 gap-5 items-center px-5 md:px-20">
           {menu.map((item) => (
-            <Card optional="p-2 flex flex-col items-center hover:shadow-md">
+            <Card optional="py-3 flex flex-col items-center hover:shadow-md">
               <span>{item.icon}</span>
               <p className="text-blue-600 font-bold text-xl">{item.keyword}</p>
               <p>{item.url}</p>

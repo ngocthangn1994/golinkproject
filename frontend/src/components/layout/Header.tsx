@@ -27,7 +27,7 @@ function Header() {
       <div className="flex items-center justify-between px-5 font-medium">
         <Logo />
 
-        <div className="grid grid-cols-6 gap-5">
+        <div className="hidden md:grid grid-cols-6 gap-5">
           {navList.map((item) => (
             <NavLink
               key={item.name}

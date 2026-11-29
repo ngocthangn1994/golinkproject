@@ -20,7 +20,7 @@ function HeroSection() {
           A few steps to <br />
           <span className="text-blue-600">faster browsing.</span>
         </p>
-        <p>
+        <p className="text-center">
           Install Golynk, create a shortcut, and reach your favorite websites
           with a words.
         </p>
